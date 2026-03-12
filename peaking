@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<body style="margin:0;background:#111;display:flex;justify-content:center;align-items:center;height:100vh;">
+
+<img id="pic" style="max-width:95%;max-height:95%;border-radius:10px;">
+
+<script>
+
+const images = [
+"https://drive.google.com/uc?export=view&id=12vD4IeU7EyglQ90Y4brvrB9WPDJk6oem",
+"https://drive.google.com/uc?export=view&id=1vSUKXuClihPK9N5_aCOhf1axozg4PBb4",
+"https://drive.google.com/uc?export=view&id=19YXiS8AW03h_9LEOvih0PeeWQkOJlFfP",
+"https://drive.google.com/uc?export=view&id=1BEfTeAwTvSchmjtUya6CphNEKDxEMoEc",
+"https://drive.google.com/uc?export=view&id=1ullKJ_wjJdBQIe0Vdv9o41A9DulnbYhu",
+"https://drive.google.com/uc?export=view&id=1s-xvjZbhIW2dTArNbLSPq5CspF5feWZ0",
+"https://drive.google.com/uc?export=view&id=1c_P9ja0qhcD_RJbKK4G9X-ihqlRGp7-i",
+"https://drive.google.com/uc?export=view&id=1IsnQVxqungvhVZAQ7ckVEY1B1KJ0frdN",
+"https://drive.google.com/uc?export=view&id=1p9PiTOJq4mUscflbHTPpKlnv8HFx-jx-",
+"https://drive.google.com/uc?export=view&id=1TM91_HilTvM1nXqSQz-RkG9xPKB6xvF8",
+"https://drive.google.com/uc?export=view&id=1dfjKEAzNOLQcVmsel1mRHzqs0BdIjigw",
+"https://drive.google.com/uc?export=view&id=12T21gDfj03H00wnkUcEFncL5m4spkmTl",
+"https://drive.google.com/uc?export=view&id=10R9VcriiE3a80bZj1wF5dPqV_Jeli8mn",
+"https://drive.google.com/uc?export=view&id=1cXD_obrT-zBPqfil5UUbNgMzjDS9BGwl"
+];
+
+const randomImage = images[Math.floor(Math.random() * images.length)];
+
+document.getElementById("pic").src = randomImage + "?t=" + new Date().getTime();
+
+</script>
+
+</body>
+</html>
